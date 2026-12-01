@@ -16,6 +16,31 @@ AW-ELC USB `187c:0551`, platform `0812`, firmware `2.1.13`, on Pop!_OS 22.04 LTS
 Other firmware and Alienware models are unverified and are rejected by the
 current guards. This is not a universal AlienFX driver.
 
+## On the owner's desk
+
+![The working lighting editor beside the owner's tower, with a gold vent outline and purple interior](docs/gallery/case-and-app.jpg)
+
+The owner's real setup: a gold-lit vent outline, purple interior, and the
+working editor alongside it. These supplied photographs and screenshots show
+the development application, titled **Area-51 Case Lights**. The standalone
+release is named **Area-51 Lighting Studio**.
+
+| The illuminated tower | The editor on the monitor |
+| --- | --- |
+| [![Gold vent lighting and purple interior on the owner's tower](docs/gallery/case-gold-purple.jpg)](docs/gallery/case-gold-purple.jpg) | [![The working lighting editor photographed on the owner's monitor](docs/gallery/app-on-monitor.jpg)](docs/gallery/app-on-monitor.jpg) |
+
+| Mapping the side view | Mapping the angled view |
+| --- | --- |
+| [![Numbered light controls beside a mapped side-view reference](docs/gallery/app-side-map.png)](docs/gallery/app-side-map.png) | [![The power-button position selected on an angled case reference](docs/gallery/app-angled-map.png)](docs/gallery/app-angled-map.png) |
+
+![Saved theme library with the rainbow design selected](docs/gallery/app-theme-library.png)
+
+Click the gallery images to inspect them at full resolution. Imported Dell
+reference artwork is visible inside the owner's app views; it is not installed
+as a default map. These still images document appearance and the interface,
+not animation timing or a measured CPU/GPU response. See the
+[gallery captions and provenance](docs/gallery/README.md).
+
 ## What it does
 
 - Select individual controller positions or groups, choose colors with a wheel
@@ -54,8 +79,8 @@ lighting commands or start telemetry. A fresh installation starts with an empty
 photo map. Click **Import photo** and choose a PNG or JPEG saved on your computer.
 Use your own photograph, or look on your case manufacturer's product page for a
 reference image; a straight-on side or front view is useful for placing pins.
-Imports stay on your computer—nothing is uploaded. No case photographs are
-bundled or required for this project's release.
+Imports stay on your computer—nothing is uploaded. No case photograph or
+personal map is installed by default; the owner's gallery is documentation.
 
 For a per-user installation with ten starter themes:
 
@@ -78,6 +103,7 @@ a service, or launch the app. Device access is a separate, narrowly scoped
 | Implemented versus physically observed behavior | [Feature inventory](docs/FEATURES.md) |
 | Code, packet flow, and storage | [Architecture](docs/ARCHITECTURE.md) |
 | Tests, validation, and limits | [Verification](docs/VERIFICATION.md) |
+| Owner's app screenshots and illuminated case | [Gallery](docs/gallery/README.md) |
 | The problem, process, and outcome | [Project case study](docs/CASE_STUDY.md) |
 | Public research and system dependencies | [Third-party notices](THIRD_PARTY_NOTICES.md) |
 | License proposals, pending human choice | [Licensing](docs/LICENSING.md) |
@@ -110,5 +136,6 @@ leave the lights partially updated. Only volatile lighting commands are used;
 firmware flashing, controller reset, and saved startup profiles are not exposed.
 
 This independent, unofficial project is not affiliated with or endorsed by Dell
-or Alienware. Manufacturer names identify tested hardware. No manufacturer case
-photographs or standalone manufacturer logos are bundled.
+or Alienware. Manufacturer names identify tested hardware. Dell reference
+imagery visible inside the owner's captures remains third-party material;
+see [asset provenance](docs/gallery/README.md#provenance-and-review-status).

@@ -72,8 +72,12 @@ user's systemd manager; it does not print the environment.
 - The software tests do not establish new firmware or hardware compatibility.
 - CPU/GPU parsing and adaptation are tested; these runs do not benchmark live
   telemetry or prove an instantaneous physical response under every workload.
-- Screenshots show real GUI widgets with illustrative data; no physical effect
-  photograph or video is included.
+- The isolated UI captures in `docs/screenshots/` show real widgets with
+  illustrative data. The separate [owner-supplied gallery](gallery/README.md)
+  contains three photographs and three screenshots of the working prototype
+  titled **Area-51 Case Lights**. Adding those approved private-review images
+  did not involve new hardware writes or tests. Stills do not establish
+  animation timing or workload response, and no video is included.
 - Pattern-based confidentiality scans and manual review reduce exposure risk
   but cannot provide an absolute guarantee about every possible secret format.
 

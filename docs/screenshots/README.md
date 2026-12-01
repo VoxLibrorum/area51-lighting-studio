@@ -4,6 +4,10 @@ These images show the actual GTK application widgets rendered into owned Cairo
 image surfaces. They are UI captures, not photographs or demonstrations of
 physical lighting. This method does not test compositor pixel readback.
 
+For the owner's separate working-app screenshots and photographs of the
+illuminated tower, see the [owner's gallery](../gallery/README.md). The capture
+method and metadata checks below apply only to the three neutral UI images here.
+
 | Image | Contents |
 | --- | --- |
 | [editor.png](editor.png) | Color editing, simultaneous numbered and image maps, and illustrative pins |

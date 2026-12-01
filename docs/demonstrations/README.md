@@ -1,15 +1,17 @@
 # Demonstration status
 
-No physical-hardware video or photograph is bundled in this review candidate.
-The source project's physical results were reported by the hardware owner; the
-software-only release checks did not repeat hardware writes.
+The [owner's gallery](../gallery/README.md) contains three photographs of the
+working setup and three app screenshots, supplied for private review. Two
+photographs show the illuminated physical tower. The software-only release
+checks and gallery preparation did not repeat hardware writes.
 
-No case photo or video is required for release. Users import their own local
-case images through the existing Import photo control. The ideas below are
-optional future demonstrations, not outstanding release requirements.
+No video is included. Users import their own local case images through the
+existing Import photo control; the gallery is not installed as a default map.
+The ideas below are optional future demonstrations.
 
 The GUI images in `../screenshots/` show actual rendered widgets with explicitly
-illustrative data. They must not be described as photographs of a working effect.
+illustrative data. The owner's separate gallery shows the working prototype.
+Neither still-image collection demonstrates animation timing or live telemetry.
 
 For a later approved recording session, useful short demonstrations are:
 

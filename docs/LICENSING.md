@@ -65,15 +65,21 @@ bundle Python, GTK, PyGObject, Cairo, GdkPixbuf, HIDAPI, or NVIDIA driver
 components. A future binary bundle or installer that redistributes those
 components needs its own dependency and license review.
 
-The original icon and any newly captured application screenshots need a
-documented distribution choice alongside the code. A screenshot's neutral
-schematic is an illustration, not a manufacturer photograph or proof of an
-observed hardware effect.
+The original icon, UI captures, and documentation gallery need a documented
+distribution choice alongside the code. The neutral schematic in
+`docs/screenshots/` is an illustration, not a manufacturer photograph or proof
+of a physical lighting effect.
 
-Dell manufacturer photographs, existing personal photo maps, private
-photographs, and screenshots containing those materials are excluded from the
-release candidate. The application supports importing a user's own pictures;
-that feature does not convey rights to redistribute the pictures.
+The owner supplied six images in [the gallery](gallery/README.md) and approved
+their inclusion in the private review repository. They depict the working
+**Area-51 Case Lights** application and the owner's hardware. Dell
+product-reference imagery visible within those captures remains third-party
+material. Private-review approval does not grant a new project license or
+establish public-release rights for that imagery.
+
+Personal map JSON and other private application state are excluded. No case
+photograph or measured map is installed by default. Importing a local image
+does not convey rights to redistribute it.
 
 ## Before public release
 

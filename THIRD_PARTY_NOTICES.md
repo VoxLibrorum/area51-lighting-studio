@@ -51,12 +51,19 @@ review.
 
 - `packaging/area51-lighting-studio.svg` is an original geometric project icon.
   It contains no embedded manufacturer photograph or external asset.
-- Application screenshots may show the original neutral schematic used for
-  presentation. Such screenshots illustrate the software interface; they are
-  not evidence that a pictured lighting configuration was applied to hardware.
-- Manufacturer photographs, downloaded product-page captures, personal photo
-  maps, and private hardware photographs are excluded. Public availability of
-  a photograph does not establish permission to redistribute it.
+- The UI captures in `docs/screenshots/` use an original neutral schematic.
+  They illustrate the software interface without demonstrating a physical
+  lighting result.
+- The six owner-supplied images in [the gallery](docs/gallery/README.md) are
+  approved for this private review. They show the owner's hardware and working
+  application titled **Area-51 Case Lights**, the predecessor to the standalone
+  **Area-51 Lighting Studio**. Dell product-reference imagery is visible inside
+  the application, including on monitors in the photographs. That imagery
+  remains third-party material; approval of these private-review captures does
+  not establish permission for its public redistribution.
+- Personal map JSON files and other private application state remain excluded.
+  No photographs or measured maps are installed as runtime defaults. Gallery
+  assets are documentation only; their public-release rights remain under review.
 - Users may import their own case photographs. The application does not
   assign a redistribution license to imported files.
 
