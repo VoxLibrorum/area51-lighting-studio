@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.env
+.env.*
+*.pem
+*.key
+*.log
+# Runtime records and personal imports do not belong in a source release.
+operation-*.json
+last-applied.json
+editor-draft.json
+before-identify.json
+light-names.json
+map.json
+controller.lock
+.map.lock
+local-data/
+local-state/

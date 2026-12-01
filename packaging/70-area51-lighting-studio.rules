@@ -1,0 +1,2 @@
+# Active local desktop user; Alienware AW-ELC controller only.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="187c", ATTRS{idProduct}=="0551", TAG+="uaccess"

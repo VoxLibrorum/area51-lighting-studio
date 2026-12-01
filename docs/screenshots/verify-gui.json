@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "hardware_access": false,
+  "sensor_sampling": false,
+  "hardware_outcomes_simulated": false,
+  "checks": [
+    "Application paths use fresh XDG roots; HOME unchanged",
+    "Hardware discovery and sensor guards reject calls",
+    "Real GTK window displays both maps and all 101 addresses without startup I/O",
+    "Selection synchronizes both ways; selected colors and names save locally",
+    "Explicit photo tagging persists normalized coordinates; zoom preserves them",
+    "Actual theme library renders; loading changes the draft and preserves names",
+    "Zone draft editor renders; activity stays stopped and no applied state is invented"
+  ],
+  "screenshots": [
+    {
+      "file": "themes.png",
+      "pixels": [
+        1280,
+        972
+      ],
+      "sha256": "f2db2ca0c999dcf0634c969ae8c31451a85425d565b2759f5c11442018ce3225",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "bKGD"
+      ],
+      "text_or_exif_metadata": false
+    },
+    {
+      "file": "zones.png",
+      "pixels": [
+        1520,
+        1260
+      ],
+      "sha256": "75bda10e8dd6d4b070d80c38bbe49fa9666d8f36c0040792d10aa32f80ba23ce",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "bKGD"
+      ],
+      "text_or_exif_metadata": false
+    },
+    {
+      "file": "editor.png",
+      "pixels": [
+        3104,
+        2038
+      ],
+      "sha256": "48d8698325ef98b6accadedbcb75b6c20ae6aaba93afd53da1026870809d2653",
+      "png_chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR",
+        "bKGD"
+      ],
+      "text_or_exif_metadata": false
+    }
+  ],
+  "capture_method": "Actual allocated GTK widgets drawn into owned Cairo surfaces",
+  "limitations": [
+    "No physical lighting, telemetry, or compositor pixel readback tested.",
+    "The enclosure illustration and pin locations are not a hardware map."
+  ],
+  "layout": {
+    "window": [
+      1552,
+      1019
+    ],
+    "workarea": [
+      2560,
+      1408
+    ],
+    "scale_factor": 2,
+    "fits_workarea": true
+  },
+  "blocked_access_attempts": 0,
+  "source_sha256": {
+    "src/case_lights.py": "e989b12de2ccfeb0f26167a80a9e6c67c5fe1c0b6e707a816c08e260e12832a1",
+    "src/case_map.py": "f1934f0985a01c3c485350f736b5a5a2b8fe0d1d80fc3543d48d77e4b6366377",
+    "src/color_wheel.py": "81815d2f10b7ea50fd7b50fbdc558a339cf66a8e12d314bd9fb6357f9be94516",
+    "src/gui.py": "56087e1b6972231f4667bb7f883195d9d9ad75f22f92a00df6cd51492c40cc9d",
+    "src/paths.py": "91f419902bc8cbd56c26c8af363c41825a28f7efe883e3aecbe257aeac661a9f",
+    "src/photo_map.py": "7a7ee4a7d18803afface6977974f14336864aa0b3239cea5a19eba7c357d0ab7",
+    "src/scenes.py": "6354f865ef20a7221541d35bba08947028c8dbb1808288544e632e2c6019d02f",
+    "src/telemetry.py": "ee18a36efabf5f8e3ad062fcc8a36b0fe13b2af3b1fbc7009b1be425c0df4bd0",
+    "src/themes.py": "519f18717eb3318634d77be97b14dffc77e7681d49e54bc54f6587c3dd432722",
+    "src/zone_controls.py": "d1d600b62b76a791456d1d53211fe19f1ed6cb4a0c213913be84c00fbde7ef38"
+  }
+}
