@@ -1,7 +1,7 @@
 # Demonstration status
 
 The [owner's gallery](../gallery/README.md) contains three photographs of the
-working setup and three app screenshots, supplied for private review. Two
+working setup and three app screenshots, supplied by the owner for display. Two
 photographs show the illuminated physical tower. The software-only release
 checks and gallery preparation did not repeat hardware writes.
 

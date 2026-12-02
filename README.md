@@ -8,8 +8,8 @@ application created through collaborative human–AI engineering. It grew out of
 practical problem: controlling an Alienware case's lighting on Linux when the
 manufacturer's control application is designed for Windows.
 
-**Release preparation:** private review candidate. A distribution license has not
-yet been selected. See [licensing review](docs/LICENSING.md).
+**License:** [GNU GPL version 3 or later](LICENSE). You can use, study, modify,
+and share the software under those terms. See [license scope and provenance](docs/LICENSING.md).
 
 **Tested hardware is deliberately narrow:** Alienware Area-51 AAT2250 chassis,
 AW-ELC USB `187c:0551`, platform `0812`, firmware `2.1.13`, on Pop!_OS 22.04 LTS.
@@ -106,7 +106,7 @@ a service, or launch the app. Device access is a separate, narrowly scoped
 | Owner's app screenshots and illuminated case | [Gallery](docs/gallery/README.md) |
 | The problem, process, and outcome | [Project case study](docs/CASE_STUDY.md) |
 | Public research and system dependencies | [Third-party notices](THIRD_PARTY_NOTICES.md) |
-| License proposals, pending human choice | [Licensing](docs/LICENSING.md) |
+| GPL-3.0-or-later, scope, and provenance | [Licensing](docs/LICENSING.md) |
 
 ## Engineering approach
 
@@ -123,6 +123,10 @@ indicator, not a precision instrument. Decorative lighting does not change fan
 speed, thermal limits, or workload behavior.
 
 ## Limitations
+
+This program is distributed without any warranty, including the implied
+warranties of merchantability or fitness for a particular purpose. See the
+[GNU General Public License](LICENSE) for details.
 
 The controller exposes 101 positions; that does not establish 101 separately
 visible bulbs. Native animations have a selection budget, fades can visibly

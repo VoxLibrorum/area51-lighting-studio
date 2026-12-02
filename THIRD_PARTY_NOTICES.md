@@ -1,8 +1,10 @@
 # Third-party references and dependency notices
 
 This document separates public research references from runtime dependencies
-and bundled project assets. It does not select a license for Area-51 Lighting
-Studio. See [the pending license review](docs/LICENSING.md).
+and bundled project assets. The project's original code, documentation, and
+original project assets are licensed under **GPL-3.0-or-later**, with the gallery
+exception described below. See [LICENSE](LICENSE) and
+[license scope and provenance](docs/LICENSING.md).
 
 ## Public protocol research
 
@@ -50,20 +52,22 @@ review.
 ## Project assets and excluded material
 
 - `packaging/area51-lighting-studio.svg` is an original geometric project icon.
-  It contains no embedded manufacturer photograph or external asset.
+  It is covered by GPL-3.0-or-later and contains no embedded manufacturer
+  photograph or external asset.
 - The UI captures in `docs/screenshots/` use an original neutral schematic.
-  They illustrate the software interface without demonstrating a physical
-  lighting result.
+  These original assets are covered by GPL-3.0-or-later. They illustrate the
+  software interface without demonstrating a physical lighting result.
 - The six owner-supplied images in [the gallery](docs/gallery/README.md) are
-  approved for this private review. They show the owner's hardware and working
+  supplied for public display in this repository and are excluded from the
+  project's GPL grant. They show the owner's hardware and working
   application titled **Area-51 Case Lights**, the predecessor to the standalone
   **Area-51 Lighting Studio**. Dell product-reference imagery is visible inside
   the application, including on monitors in the photographs. That imagery
-  remains third-party material; approval of these private-review captures does
-  not establish permission for its public redistribution.
+  remains third-party material. Including these captures does not assign a
+  redistribution license to the gallery files or underlying artwork.
 - Personal map JSON files and other private application state remain excluded.
   No photographs or measured maps are installed as runtime defaults. Gallery
-  assets are documentation only; their public-release rights remain under review.
+  assets are documentation only.
 - Users may import their own case photographs. The application does not
   assign a redistribution license to imported files.
 

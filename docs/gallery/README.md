@@ -1,7 +1,7 @@
 # Owner's desk and lighting gallery
 
-The project owner supplied these six images for the private repository on
-2026-12-01. They show the working development application, **Area-51 Case
+The project owner supplied these six images on 2026-12-01 and approved their
+public display. They show the working development application, **Area-51 Case
 Lights**, and the owner's setup. The standalone distribution is named
 **Area-51 Lighting Studio** and starts with an empty photo map.
 
@@ -53,10 +53,11 @@ was applied to the physical tower.
   into the working app. That artwork remains third-party material; an owner-created
   screenshot does not grant a new license to the underlying artwork.
 - The theme screenshot retains a local library path and a personal theme
-  label as supplied. These images are included for the owner's private review.
-- Public release still requires the project's license decision and a review
-  of these assets, including embedded reference artwork and visible personal
-  details. No new software or image license is assigned here.
+  label as supplied and approved by the owner for display.
+- The software is licensed under GPL-3.0-or-later. These gallery files are
+  separate documentation assets, outside the software's GPL grant; no
+  redistribution license for the photographs or embedded third-party artwork
+  is assigned here. See [license scope](../LICENSING.md).
 
 The images are documentation, not installed default photographs or personal
 map JSON. The [neutral GUI captures](../screenshots/README.md) separately show

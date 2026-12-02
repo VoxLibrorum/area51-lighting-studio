@@ -42,11 +42,11 @@ installation, and distinguishing prior hardware observations from new
 software-only checks. See
 [verification](VERIFICATION.md) for measured test results and limitations.
 
-The owner later supplied a [documentation gallery](gallery/README.md) for private
-review, showing the working **Area-51 Case Lights** interface and the physical
+The owner supplied a [documentation gallery](gallery/README.md) for public
+display, showing the working **Area-51 Case Lights** interface and the physical
 case. The standalone release is named **Area-51 Lighting Studio**. Dell reference
-imagery visible in those captures remains third-party material under public-release
-review; the gallery does not install a default map or constitute a new hardware test.
+imagery visible in those captures remains third-party material; the gallery
+does not install a default map or constitute a new hardware test.
 
 The work demonstrates hardware integration, bounded protocol implementation,
 desktop interaction design, data validation, persistent configuration, automated

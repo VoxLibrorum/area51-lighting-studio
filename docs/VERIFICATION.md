@@ -75,7 +75,7 @@ user's systemd manager; it does not print the environment.
 - The isolated UI captures in `docs/screenshots/` show real widgets with
   illustrative data. The separate [owner-supplied gallery](gallery/README.md)
   contains three photographs and three screenshots of the working prototype
-  titled **Area-51 Case Lights**. Adding those approved private-review images
+  titled **Area-51 Case Lights**. Adding those owner-supplied gallery images
   did not involve new hardware writes or tests. Stills do not establish
   animation timing or workload response, and no video is included.
 - Pattern-based confidentiality scans and manual review reduce exposure risk
@@ -86,5 +86,5 @@ correct an installer desktop-entry quoting defect for literal backslashes and
 a photo-pin drawing defect that could join consecutive pins with stray lines.
 Both fixes are confined to the staged release. Remaining product and
 hardware limitations are listed in [HARDWARE.md](HARDWARE.md) and
-[FEATURES.md](FEATURES.md). License choice and approval for public release remain
-open; private review upload is authorized.
+[FEATURES.md](FEATURES.md). The owner selected GPL-3.0-or-later and authorized
+public repository visibility. See [license scope](LICENSING.md).
